@@ -8,8 +8,12 @@ by (1 minus worst drawdown), with a 0.3 percent fee on every fill.
 
 Hold BTC by default. BTC is the safe asset in this scoring system, so
 the bot only leaves it when one asset shows a slow, confirmed uptrend
-against BTC. It holds at most one position at a time, sized at a fixed
-share of total holdings, so the rest stays in BTC as a drawdown cushion.
+against BTC. It holds at most one position at a time, sized at the
+full holdings. The entry signal is deliberately rare and slow, so when
+it finally fires the bot commits fully: in a winner-take-most field a
+cautious partial size caps the upside that decides the prizes, while
+the trend filter, trailing stop and cooldown carry the drawdown
+protection instead of a cash cushion.
 
 ## Entry
 
